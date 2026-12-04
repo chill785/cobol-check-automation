@@ -2,7 +2,7 @@
 
 # zowe_operations.sh
 # Convert username to lowercase
-LOWERCASE_USERNAME=$( echo "$ZOWE_USERNAME" | tr '[:upper:] ' '[:lower:] ')
+LOWERCASE_USERNAME=$(echo "$ZOWE_USERNAME" | tr '[:upper:]' '[:lower:]')
 
 # Check if directory exists, create if it doesn't
 if ! zowe zos-files list uss "/z/$LOWERCASE_USERNAME/cobolcheck" --response-timeout 30 &>/dev/null; then
