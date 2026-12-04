@@ -11,7 +11,7 @@ export PATH=$PATH:/usr/lpp/zowe/cli/node/bin
 java -version
 
 # Set ZOWE_USERNAME
-ZOWE_USERNAME="Z72060" # Replace with the actual username
+# ZOWE_USERNAME="Z72060" # Replace with the actual username
 
 # Change to the cobolcheck directory
 cd cobolcheck
@@ -29,7 +29,7 @@ echo "Made linux_gnucobol_run_tests executable"
 cd ..
 
 # Function to run cobolcheck and copy files
-run_cobolcheck () {
+run_cobolcheck() {
   program=$1
   echo "Running cobolcheck for $program"
   
